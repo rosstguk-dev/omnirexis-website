@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a good Pilates intro offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One that's simple to understand and gives you a reason to stay in touch: a single taster, a small intro pack, a first week bundle or an intro session before group classes. The format matters less than a clear end date and a personal follow-up after the first class."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I turn intro clients into regulars?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send a short, personal message after the first class that suggests one specific next class, nudge anyone who hasn't booked again within a few days, and remind them before their intro offer runs out. Then stop, and stop straight away if anyone says no thanks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a studio follow up after a first class?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The same day or the next morning, while the class is still fresh in their mind. A message from the instructor who taught them usually reads best."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I answer enquiries when I'm teaching all day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Put the details of your intro offer where people look, send a short holding reply when you can't answer properly, keep one list of open enquiries from every channel and name one person to clear it each day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can intro offer follow-up be automated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The repeatable parts can, like logging enquiries in one place, reminding your team when an intro client hasn't rebooked and stopping when they do. The message after the first class and any health questions should stay with a person. Omnirexis sets up follow-ups for enquiries by phone, web form or email around the tools you already use."
+      }
+    }
+  ]
+}

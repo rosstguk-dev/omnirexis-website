@@ -14,6 +14,8 @@ import gymRetentionBody from "@/content/blog/gym-member-retention-strategies.md?
 import gymRetentionFaq from "@/content/blog/gym-member-retention-strategies.faq.json";
 import followUpLeadsBody from "@/content/blog/how-to-follow-up-gym-leads.md?raw";
 import followUpLeadsFaq from "@/content/blog/how-to-follow-up-gym-leads.faq.json";
+import pilatesIntroBody from "@/content/blog/pilates-intro-offer.md?raw";
+import pilatesIntroFaq from "@/content/blog/pilates-intro-offer.faq.json";
 
 export type BlogAudience = "gyms" | "studios" | "pts";
 
@@ -147,6 +149,23 @@ export const POSTS: BlogPost[] = [
     sections: [],
     body: followUpLeadsBody,
     faqJsonLd: followUpLeadsFaq,
+  },
+  {
+    // P4 in docs/SEO-CONTENT-PLAN.md (studio guide owed under master §12.9). DRAFT by CoS 29 Nov 2026 from the P4 outline:
+    // X scan 29 Nov 2026 (nothing usable, no figures taken), no statistics or prices. Needs Brand & Social polish and F&Q QC; set `published` only after F&Q PASS.
+    slug: "pilates-intro-offer",
+    title: "Pilates intro offer: how studio owners turn a first class into a second booking",
+    metaTitle: "Pilates Intro Offers: Turning a First Class Into a Second Booking",
+    description:
+      "For Pilates studio owners: common intro offer formats, why the follow-up after class one matters more than the price, and a simple routine your studio owns.",
+    excerpt:
+      "Most Pilates studios don't struggle to get someone through the door for a first class. The harder part is the second booking.",
+    audience: "studios",
+    linksTo: "/pilates-yoga-studios",
+    intro: "",
+    sections: [],
+    body: pilatesIntroBody,
+    faqJsonLd: pilatesIntroFaq,
   },
 ];
 
