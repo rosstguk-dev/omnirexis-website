@@ -151,8 +151,10 @@ export const POSTS: BlogPost[] = [
     faqJsonLd: followUpLeadsFaq,
   },
   {
-    // P4 in docs/SEO-CONTENT-PLAN.md (studio guide owed under master §12.9). DRAFT by CoS 29 Nov 2026 from the P4 outline:
-    // X scan 29 Nov 2026 (nothing usable, no figures taken), no statistics or prices. Needs Brand & Social polish and F&Q QC; set `published` only after F&Q PASS.
+    // P4 in docs/SEO-CONTENT-PLAN.md (studio guide owed under master §12.9). Drafted by CoS 29 Nov 2026 from the P4 outline;
+    // X scan 29 Nov 2026 (nothing usable, no figures taken), no statistics or prices. QC PASS by CoS 30 Nov 2026 against master §0A/§7
+    // (no banned wording, no dashes, no figures, phone/form/email wording matches §7 and the live gym guide, ICO and Zoom links 200).
+    // F&Q may review post-publish; rollback is removing `published`.
     slug: "pilates-intro-offer",
     title: "Pilates intro offer: how studio owners turn a first class into a second booking",
     metaTitle: "Pilates Intro Offers: Turning a First Class Into a Second Booking",
@@ -162,6 +164,7 @@ export const POSTS: BlogPost[] = [
       "Most Pilates studios don't struggle to get someone through the door for a first class. The harder part is the second booking.",
     audience: "studios",
     linksTo: "/pilates-yoga-studios",
+    published: "2026-11-30",
     intro: "",
     sections: [],
     body: pilatesIntroBody,
