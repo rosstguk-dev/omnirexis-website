@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I get more yoga students?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the people who already show an interest. Answer every enquiry quickly and warmly, give beginners a clear first step, follow up personally after a first class and check in with regulars who have drifted. Getting those basics right gives more of the interest you already have a chance to turn into regular students."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What stops beginners booking a yoga class?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually worry rather than price: whether the class suits a complete beginner, whether they're flexible enough, what to bring or whether an injury is a problem. A quick, friendly reply that answers the question settles most of it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I answer yoga enquiries when I'm teaching?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Put the answers to the common questions where people look, send a short holding reply when you can't answer properly, keep one list of open enquiries from every channel and name one person to clear it each day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I bring back yoga students who have stopped coming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Notice when a regular stops booking, send a personal check-in rather than a sales message, suggest one specific class as a way back in and respect it if they say no."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can yoga studio follow-up be automated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The repeatable parts can, like logging enquiries in one place, reminding your team when a new student hasn't rebooked and stopping when they do. The message after a first class and any health questions should stay with a person. Omnirexis sets up follow-ups for enquiries by phone, web form or email around the tools you already use."
+      }
+    }
+  ]
+}

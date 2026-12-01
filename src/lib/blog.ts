@@ -16,6 +16,8 @@ import followUpLeadsBody from "@/content/blog/how-to-follow-up-gym-leads.md?raw"
 import followUpLeadsFaq from "@/content/blog/how-to-follow-up-gym-leads.faq.json";
 import pilatesIntroBody from "@/content/blog/pilates-intro-offer.md?raw";
 import pilatesIntroFaq from "@/content/blog/pilates-intro-offer.faq.json";
+import yogaStudentsBody from "@/content/blog/how-to-get-more-yoga-students.md?raw";
+import yogaStudentsFaq from "@/content/blog/how-to-get-more-yoga-students.faq.json";
 
 export type BlogAudience = "gyms" | "studios" | "pts";
 
@@ -169,6 +171,26 @@ export const POSTS: BlogPost[] = [
     sections: [],
     body: pilatesIntroBody,
     faqJsonLd: pilatesIntroFaq,
+  },
+  {
+    // P12 in docs/SEO-CONTENT-PLAN.md (second studio guide, master §12.9). Drafted by CoS 1 Dec 2026 from the P12 outline;
+    // X scan 1 Dec 2026 (nothing usable, no figures taken), no statistics or prices. QC PASS by CoS 1 Dec 2026 against master §0A/§7
+    // (no banned wording, no dashes, no figures, phone/form/email wording matches §7 and the live Pilates guide, ICO, Zoom and internal links 200).
+    // F&Q may review post-publish; rollback is removing `published`.
+    slug: "how-to-get-more-yoga-students",
+    title: "How to get more yoga students: turning enquiries and first classes into regulars",
+    metaTitle: "How to Get More Yoga Students at an Independent Studio",
+    description:
+      "For yoga studio owners: what stops beginners booking, answering enquiries while you teach, and a simple follow-up routine your studio owns.",
+    excerpt:
+      "Getting more yoga students isn't only about reaching more people. For most independent studios, plenty of people already show an interest.",
+    audience: "studios",
+    linksTo: "/pilates-yoga-studios",
+    published: "2026-12-01",
+    intro: "",
+    sections: [],
+    body: yogaStudentsBody,
+    faqJsonLd: yogaStudentsFaq,
   },
 ];
 
