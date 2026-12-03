@@ -154,6 +154,8 @@ function StudiosPage() {
             "pilates-intro-offer",
             "how-to-fill-pilates-classes",
             "how-to-get-more-yoga-students",
+            "make-vs-n8n-for-gyms",
+            "ai-or-si-super-intelligence-gyms",
           ]}
         />
 
