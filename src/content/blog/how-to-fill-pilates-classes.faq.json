@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I fill Pilates classes without discounting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the timetable: work out which classes are quiet and why, and make it clear who each class is for. Then turn intro clients into regulars, make it easy to refill late cancellations and make sure every enquiry gets a reply and one follow-up. Those steps fill more spaces from the interest you already have."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are some of my Pilates classes always quiet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually it's the time, the name or visibility rather than the class itself. The people you serve may not be free then, the class name may not tell a beginner they'll fit in, or regulars may never look beyond their usual slot. Sometimes moving or merging a class is the right answer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I fill late cancellations in Pilates classes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the waitlist in your booking system, switch on automatic offers if it has them, explain your cancellation policy plainly when people book and tell regulars how to grab a space that opens up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I offer a quiet class to new clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can be a good fit. A quieter class is calmer and the teacher has more time for each person, which suits someone who has just finished an intro class. Suggest one specific class rather than the whole timetable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Pilates studio follow-up be automated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The repeatable parts can, like logging enquiries in one place, nudging your team when an enquiry or a new client has gone quiet and stopping when they book. The message after a first class and any health questions should stay with a person. Omnirexis sets up follow-ups for enquiries by phone, web form or email around the tools you already use."
+      }
+    }
+  ]
+}

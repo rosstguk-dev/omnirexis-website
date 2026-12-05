@@ -18,6 +18,8 @@ import pilatesIntroBody from "@/content/blog/pilates-intro-offer.md?raw";
 import pilatesIntroFaq from "@/content/blog/pilates-intro-offer.faq.json";
 import yogaStudentsBody from "@/content/blog/how-to-get-more-yoga-students.md?raw";
 import yogaStudentsFaq from "@/content/blog/how-to-get-more-yoga-students.faq.json";
+import fillPilatesBody from "@/content/blog/how-to-fill-pilates-classes.md?raw";
+import fillPilatesFaq from "@/content/blog/how-to-fill-pilates-classes.faq.json";
 
 export type BlogAudience = "gyms" | "studios" | "pts";
 
@@ -191,6 +193,26 @@ export const POSTS: BlogPost[] = [
     sections: [],
     body: yogaStudentsBody,
     faqJsonLd: yogaStudentsFaq,
+  },
+  {
+    // P7 (docs/SEO-CONTENT-PLAN.md), written 5 Dec 2026 by CoS from the P7 outline, same format as the yoga and Pilates guides.
+    // X scan 5 Dec 2026 (one usable theme: a studio can have a waitlist in the evening and an empty room at noon; no figures taken), no statistics or prices.
+    // QC PASS by CoS 5 Dec 2026 against master §0A/§7 (no banned wording, no dashes, no figures, no booking systems named, no waitlist feature claimed,
+    // phone/form/email wording matches the live yoga guide). F&Q may review post-publish; rollback is removing `published`.
+    slug: "how-to-fill-pilates-classes",
+    title: "How to fill Pilates classes without discounting every week",
+    metaTitle: "How to Fill Pilates Classes Without Discounting",
+    description:
+      "For Pilates studio owners: read your timetable, turn intro clients into regulars, refill late cancellations and follow up every enquiry.",
+    excerpt:
+      "Filling Pilates classes isn't only about finding new clients. Most independent studios have a timetable that's lopsided.",
+    audience: "studios",
+    linksTo: "/pilates-yoga-studios",
+    published: "2026-12-05",
+    intro: "",
+    sections: [],
+    body: fillPilatesBody,
+    faqJsonLd: fillPilatesFaq,
   },
 ];
 
