@@ -4,7 +4,7 @@ import { CtaBand } from "@/components/site/cta-band";
 import { SiteLayout } from "@/components/site/layout";
 import { MarkdownBody } from "@/components/site/markdown-body";
 import { PageHero } from "@/components/site/page-hero";
-import { findPublishedPost } from "@/lib/blog";
+import { findPublishedPost, publishedPosts, type BlogPost } from "@/lib/blog";
 import { ptSignup } from "@/lib/site";
 import { jsonLdGraph, OG_IMAGE, pageSeo, SITE_URL } from "@/lib/page-seo";
 
@@ -44,6 +44,19 @@ export const Route = createFileRoute("/blog/$slug")({
   component: BlogPostPage,
 });
 
+/** Up to three other live guides, closest audience first (same audience, then shared alsoFor), newest next. */
+function relatedPosts(post: BlogPost, limit = 3): BlogPost[] {
+  const mine = new Set([post.audience, ...(post.alsoFor ?? [])]);
+  const score = (p: BlogPost) =>
+    p.audience === post.audience ? 2 : [p.audience, ...(p.alsoFor ?? [])].some((a) => mine.has(a)) ? 1 : 0;
+  return publishedPosts()
+    .filter((p) => p.slug !== post.slug)
+    .map((p, i) => ({ p, s: score(p), i }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .slice(0, limit)
+    .map((x) => x.p);
+}
+
 /** Adds a post's own FAQPage node next to the Article, in one @graph. */
 function withFaq(faq: Record<string, unknown> | undefined, article: Record<string, unknown>) {
   if (!faq) return article;
@@ -54,6 +67,7 @@ function withFaq(faq: Record<string, unknown> | undefined, article: Record<strin
 function BlogPostPage() {
   const { post } = Route.useLoaderData();
   const isPt = post.audience === "pts";
+  const related = relatedPosts(post);
   return (
     <SiteLayout>
       <PageHero kicker="Guide" title={post.title} lede={post.intro || undefined}>
@@ -113,6 +127,27 @@ function BlogPostPage() {
             All guides
           </Link>
         </p>
+        {related.length ? (
+          <nav aria-labelledby="more-guides" className="mt-14 border-t border-line pt-10">
+            <h2 id="more-guides" className="font-sans text-2xl tracking-tight sm:text-3xl">
+              More guides
+            </h2>
+            <ul className="mt-6 grid gap-4">
+              {related.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    to="/blog/$slug"
+                    params={{ slug: p.slug }}
+                    className="flex h-full flex-col rounded-xl border border-line p-5 hover:border-line-strong"
+                  >
+                    <span className="text-base font-medium tracking-tight text-bone">{p.title}</span>
+                    <span className="mt-2 text-sm text-muted">{p.excerpt ?? p.description}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null}
       </article>
       {isPt ? (
         <CtaBand
