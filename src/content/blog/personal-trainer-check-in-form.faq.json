@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should a personal trainer check-in form include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep it to a few groups: body and activity (weight if relevant, average daily steps), training and nutrition adherence scored 1 to 10, how the client is feeling (sleep quality, energy, stress and mood scored 1 to 5), and open questions on wins and problems. Numbers make check-ins easy to compare, and the open questions tell you why things changed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should a personal trainer check in with clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That's your choice. Some trainers check in weekly, some every fortnight and some at the start of each training block. Pick a rhythm you can keep up for every client, because a check-in that never gets a reply teaches clients to stop filling it in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are good weekly check-in questions for online coaching clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask how well they stuck to training and nutrition from 1 to 10, how their sleep, energy, stress and mood were from 1 to 5, what went well, what got in the way and anything they want you to know. For online clients, make sure every check-in gets a written reply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I give check-in feedback that clients read?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reply to what they actually wrote, mention one of their wins, pick one thing to change this week and explain it in a sentence. Look back at the last few check-ins first, so you're responding to a pattern rather than one bad week."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free app for personal trainer check-ins?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Omnirexis PT has a Free plan for up to two active clients. It is a free plan, not a trial. Check-ins are saved against each client alongside their programmes and sessions."
+      }
+    }
+  ]
+}

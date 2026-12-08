@@ -20,6 +20,8 @@ import yogaStudentsBody from "@/content/blog/how-to-get-more-yoga-students.md?ra
 import yogaStudentsFaq from "@/content/blog/how-to-get-more-yoga-students.faq.json";
 import fillPilatesBody from "@/content/blog/how-to-fill-pilates-classes.md?raw";
 import fillPilatesFaq from "@/content/blog/how-to-fill-pilates-classes.faq.json";
+import ptCheckInBody from "@/content/blog/personal-trainer-check-in-form.md?raw";
+import ptCheckInFaq from "@/content/blog/personal-trainer-check-in-form.faq.json";
 
 export type BlogAudience = "gyms" | "studios" | "pts";
 
@@ -213,6 +215,28 @@ export const POSTS: BlogPost[] = [
     sections: [],
     body: fillPilatesBody,
     faqJsonLd: fillPilatesFaq,
+  },
+  {
+    // P3 (docs/SEO-CONTENT-PLAN.md), written 8 Dec 2026 by CoS from the P3 outline. Second live PT guide.
+    // X scan 8 Dec 2026 (one usable theme: most of the work happens when the trainer isn't around; no figures taken), no statistics or prices.
+    // Check-in fields verified against Omnirexis-PT main c6dcd35 (app/app/check-ins/page.tsx) and match the live /pt wording word for word.
+    // QC PASS by CoS 8 Dec 2026 against master §0A/§7 and plan §2 PT rules (free plan not trial, no portal/login, no messaging, no packs,
+    // never says the app schedules or sends check-ins). F&Q may review post-publish; rollback is removing `published`.
+    slug: "personal-trainer-check-in-form",
+    title: "Personal trainer check-in form: questions to copy",
+    metaTitle: "Personal Trainer Check-In Form: Questions to Copy",
+    description:
+      "Check-in questions for personal trainers and online coaches: what to ask, how to score it, how to give feedback clients read and where to keep it.",
+    excerpt:
+      "A good check-in is the part of coaching that happens when you're not in the room. Here are the questions to copy.",
+    audience: "pts",
+    srcTag: "personal-trainer-check-in-form",
+    linksTo: "/pt",
+    published: "2026-12-08",
+    intro: "",
+    sections: [],
+    body: ptCheckInBody,
+    faqJsonLd: ptCheckInFaq,
   },
 ];
 
