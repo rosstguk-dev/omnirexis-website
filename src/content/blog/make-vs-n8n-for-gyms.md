@@ -6,7 +6,7 @@ If you run a gym, a studio or a PT business, you've probably heard that automati
 
 Both are visual automation tools. You connect your apps (your inbox, forms, spreadsheets, CRM, calendar) and build workflows that run on their own. Both can do the jobs a fitness business cares about, like following up enquiries and moving data between systems.
 
-We'll be upfront about where we stand. Omnirexis runs on n8n, on the paid Cloud Pro plan, and we use it every day. We have not run our business on Make. We've opened a free Make account and compared it with n8n on features and pricing, so treat the Make side as an informed assessment, not a long-term user review.
+We'll be upfront about where we stand. Omnirexis runs on n8n, on the paid Cloud Starter plan, and we use it every day. We have not run our business on Make. We've opened a free Make account and compared it with n8n on features and pricing, so treat the Make side as an informed assessment, not a long-term user review.
 
 ## What we actually use n8n for
 
@@ -30,7 +30,7 @@ None of this is complicated, and that's the point. The value comes from jobs tha
 | Code | Code app on paid plans (JavaScript or Python) | JavaScript or Python code steps built in |
 | Hosting | Cloud (AWS, EU or North America) | Cloud (EU, Frankfurt) or self-hosted |
 
-For reference, our own n8n Cloud Pro plan costs about £72 a month including VAT, paid monthly. Your cost will depend on the plan size and billing period you choose.
+Your cost will depend on the plan size and billing period you choose. Check the current prices on n8n's pricing page before you sign up.
 
 ## The pricing difference that actually matters
 
@@ -96,7 +96,7 @@ Make uses credits: most actions inside a workflow use one, so longer workflows c
 
 ### Which tool does Omnirexis use?
 
-We run Omnirexis on n8n Cloud Pro. We've compared Make on features and pricing but don't run our business on it.
+We run Omnirexis on n8n Cloud Starter. We've compared Make on features and pricing but don't run our business on it.
 
 ### Can I automate gym enquiry follow-up with either tool?
 
