@@ -23,16 +23,13 @@ function ProcessPage() {
     <SiteLayout>
       <PageHero
         kicker="How it works"
-        title="A clear path from the first conversation to daily use."
-        lede="Five stages, a defined scope, and a practical handover. You always know what happens next. You do not need a technical brief to start."
+        title="How we set up your automation."
+        lede="Start with a free 30-minute Zoom. Tell us what takes up your time, and we’ll work out what to automate first. You don’t need a technical brief."
       >
         <div className="mt-8">
-          <Button
-            asChild
-            className="h-auto min-h-12 whitespace-normal py-3 text-center"
-          >
+          <Button asChild className="h-auto min-h-12 whitespace-normal py-3 text-center">
             <a href={BOOK_CALL} target="_blank" rel="noreferrer">
-              Book a free 30 minute Zoom strategy call
+              Book a free call
               <ArrowUpRight />
             </a>
           </Button>
@@ -45,34 +42,18 @@ function ProcessPage() {
             key={item.index}
             className="grid gap-6 border-b border-line py-14 lg:grid-cols-12 lg:gap-10"
           >
-            <p className="font-sans text-5xl text-pine lg:col-span-2">
-              {item.index}
-            </p>
+            <p className="font-sans text-5xl text-pine lg:col-span-2">{item.index}</p>
             <div className="lg:col-span-10">
               <div className="flex flex-wrap items-baseline justify-between gap-3">
                 <h2 className="font-sans text-3xl tracking-tight">{item.name}</h2>
                 <p className="text-sm tracking-wide text-muted">{item.time}</p>
               </div>
-              <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                {item.body}
-              </p>
+              <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{item.body}</p>
             </div>
           </li>
         ))}
       </ol>
 
-      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
-        <div className="rounded-xl bg-paper-2 px-8 py-12 sm:px-12">
-          <h2 className="font-sans text-3xl tracking-tight">
-            You don’t need a technical brief.
-          </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-            Tell us what takes too long, what gets missed, and what you wish the
-            systems could do. We will tell you whether there is a first project
-            worth doing.
-          </p>
-        </div>
-      </section>
       <CtaBand />
     </SiteLayout>
   );

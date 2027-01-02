@@ -40,17 +40,29 @@ export const ADDRESS = {
   postcode: "M2 3WQ",
 };
 
+export const AUDIENCES = [
+  { to: "/gyms", label: "Gyms" },
+  { to: "/leisure", label: "Leisure clubs & spas" },
+  { to: "/pt", label: "Personal trainers" },
+  { to: "/pilates-yoga-studios", label: "Pilates & yoga studios" },
+] as const;
+
 export const NAV = [
-  { to: "/solutions" as const, label: "Solutions" },
-  { to: "/process" as const, label: "Process" },
-  { to: "/gyms" as const, label: "Gyms" },
-  { to: "/pt" as const, label: "PT" },
-  { to: "/leisure" as const, label: "Leisure" },
-  { to: "/rapid-services" as const, label: "Studio" },
-  { to: "/about" as const, label: "About" },
-  { to: "/blog" as const, label: "Blog" },
-  { to: "/contact" as const, label: "Contact" },
-];
+  {
+    label: "Solutions",
+    links: [
+      { to: "/solutions", label: "All solutions" },
+      { to: "/lead-follow-up-automation", label: "Lead follow-up" },
+      { to: "/pt", label: "Omnirexis PT" },
+      { to: "/rapid-services", label: "Content & documents" },
+    ],
+  },
+  { label: "Who we help", links: AUDIENCES },
+  { to: "/process", label: "How it works" },
+  { to: "/about", label: "About" },
+  { to: "/blog", label: "Insights" },
+  { to: "/contact", label: "Contact" },
+] as const;
 
 export const SOLUTIONS = [
   {
@@ -118,31 +130,31 @@ export const PROCESS = [
     index: "01",
     name: "Discovery call",
     time: "30 minutes",
-    body: "The business, the tools you already use, and the work that takes too long. You do not need a technical brief.",
+    body: "We walk through a typical day with you, from the first enquiry to the last class. Which tasks keep you at your desk?",
   },
   {
     index: "02",
     name: "Opportunity audit",
-    time: "Mapped, not guessed",
-    body: "We map the work and name the highest-value starting point. Cost, benefit and fit, in writing.",
+    time: "Choose a starting point",
+    body: "We trace where work gets repeated or missed and recommend what to change first, with expected costs and benefits in writing.",
   },
   {
     index: "03",
     name: "Solution design",
     time: "Agreed in writing",
-    body: "The stack, the scope, the plan. Established tools where they fit; our own software where it is the better job.",
+    body: "Together we agree which tools to connect, what happens automatically and when a member of staff should step in.",
   },
   {
     index: "04",
     name: "Implementation",
     time: "Configured, integrated, tested",
-    body: "Built around your workflow, with handoffs checked before anyone relies on it on a Tuesday morning.",
+    body: "We connect the tools, test each step and show your team how to use the new setup before it goes live.",
   },
   {
     index: "05",
     name: "Optimise & support",
-    time: "As scoped",
-    body: "Review what moved, improve what works, and keep the support you actually agreed. Not an open-ended retainer by stealth.",
+    time: "As agreed",
+    body: "We review the results with you and make adjustments. We agree the scope and cost of any ongoing support up front.",
   },
 ];
 

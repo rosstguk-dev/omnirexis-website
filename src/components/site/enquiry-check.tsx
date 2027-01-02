@@ -1,11 +1,22 @@
 import type { ReactNode } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CtaBand } from "@/components/site/cta-band";
 import { ContentSection, Points } from "@/components/site/content-section";
 import { BOOK_CALL, EMAIL } from "@/lib/site";
 
 const ENQUIRY_CHECK_MAILTO = `mailto:${EMAIL}?subject=Free%20enquiry%20follow-up%20check`;
+
+export function FreeCheck() {
+  return (
+    <Button asChild size="lg">
+      <Link to="/contact" search={{ intent: "check" }}>
+        Get a free enquiry check <ArrowRight />
+      </Link>
+    </Button>
+  );
+}
 
 /** Check is the main ask. The Zoom Scheduler call is the next step. */
 export function EnquiryCheckBand() {
@@ -14,11 +25,11 @@ export function EnquiryCheckBand() {
       kicker="Free enquiry follow-up check"
       title="A free one-page check of how you follow up enquiries."
       body="Not sure where your enquiries slip? With your OK, Ross sends one enquiry through your website form, email or WhatsApp, signed as himself so you know it is the check, then follows what happens as a new customer would."
-      primaryHref={ENQUIRY_CHECK_MAILTO}
-      primaryLabel="Request a free enquiry follow-up check"
+      primaryHref="/contact?intent=check"
+      primaryLabel="Get a free enquiry check"
       primaryExternal={false}
       secondaryHref={BOOK_CALL}
-      secondaryLabel="Book a free 30 minute Zoom strategy call"
+      secondaryLabel="Book a free call"
       note="Free, and no obligation to book anything."
     />
   );
@@ -28,17 +39,7 @@ export function EnquiryCheckActions({ extra }: { extra?: ReactNode }) {
   return (
     <div className="mt-8">
       <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
-        <Button
-          asChild
-          variant="solid"
-          size="lg"
-          className="h-auto min-h-12 whitespace-normal py-3 text-center"
-        >
-          <a href={ENQUIRY_CHECK_MAILTO}>
-            Request a free enquiry follow-up check
-            <ArrowUpRight />
-          </a>
-        </Button>
+        <FreeCheck />
         <Button
           asChild
           variant="outline"
@@ -46,7 +47,7 @@ export function EnquiryCheckActions({ extra }: { extra?: ReactNode }) {
           className="h-auto min-h-12 whitespace-normal py-3 text-center"
         >
           <a href={BOOK_CALL} target="_blank" rel="noreferrer">
-            Book a free 30 minute Zoom strategy call
+            Book a free call
             <ArrowUpRight />
           </a>
         </Button>
