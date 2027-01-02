@@ -108,9 +108,9 @@ function SolutionsPage() {
   return (
     <SiteLayout>
       <PageHero
-        kicker="How we set it up"
-        title="Tools that become part of the workforce."
-        lede="We show which tools do what, how they work together, and how that setup becomes part of the team. Start with a free 30 minute Zoom strategy call."
+        kicker="Our solutions"
+        title="From first enquiry to regular member."
+        lede="We connect the tools you already use to log enquiries, follow up with potential members and cut repeat admin. We show your team how it all works."
       >
         <div className="mt-8">
           <Button
@@ -118,7 +118,7 @@ function SolutionsPage() {
             className="h-auto min-h-12 whitespace-normal py-3 text-center"
           >
             <a href={BOOK_CALL} target="_blank" rel="noreferrer">
-              Book a free 30 minute Zoom strategy call
+              Book a free call
               <ArrowUpRight />
             </a>
           </Button>

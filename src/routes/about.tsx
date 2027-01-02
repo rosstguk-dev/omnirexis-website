@@ -20,9 +20,9 @@ function AboutPage() {
   return (
     <SiteLayout>
       <PageHero
-        kicker="The firm"
-        title="We educate owners. Then the tools act like staff."
-        lede="Omnirexis helps fitness and leisure operators use AI properly. Independent studio, gym, spa and leisure club owners and managers across the UK."
+        kicker="About Omnirexis"
+        title="Built on experience on the gym floor."
+        lede="We help independent gyms, studios, spas and leisure clubs across the UK use AI to handle repeat tasks. We teach owners how to run the systems we set up."
       />
 
       <section className="border-b border-line">

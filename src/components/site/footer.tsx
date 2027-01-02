@@ -1,24 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { Wordmark } from "@/components/site/mark";
 import { SocialLinks } from "@/components/site/social-icons";
-import {
-  ADDRESS,
-  BOOK_CALL,
-  EMAIL,
-  LINKEDIN,
-  PHONE,
-  PHONE_HREF,
-} from "@/lib/site";
+import { ADDRESS, BOOK_CALL, EMAIL, LINKEDIN, PHONE, PHONE_HREF } from "@/lib/site";
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-line-on-ink bg-ink text-bone">
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-12">
+      <div className="site-width grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Wordmark invert />
+          <Link to="/" aria-label="Omnirexis home" className="inline-flex">
+            <Wordmark className="brightness-125" />
+          </Link>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-bone/65">
-            We give fitness and leisure businesses their time back, so you can
-            focus on your clients.
+            We give fitness and leisure businesses their time back, so you can focus on your
+            clients.
           </p>
           <p className="mt-6 text-xs tracking-mark text-subtle uppercase">
             Intelligence. Automated.
@@ -28,10 +23,10 @@ export function SiteFooter() {
           </nav>
         </div>
 
-        <div className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
+        <div className="grid grid-cols-2 gap-6 md:grid-cols-3 lg:col-span-8">
           <div>
             <p className="font-mono text-xs font-medium tracking-mark text-subtle uppercase">
-              Practice
+              Services
             </p>
             <ul className="mt-4 space-y-2.5 text-sm max-md:space-y-0 max-md:[&_a]:inline-block max-md:[&_a]:py-[13px]">
               <li>
@@ -40,10 +35,7 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/lead-follow-up-automation"
-                  className="text-bone/80 hover:text-bone"
-                >
+                <Link to="/lead-follow-up-automation" className="text-bone/80 hover:text-bone">
                   Lead follow-up automation
                 </Link>
               </li>
@@ -53,10 +45,7 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/pilates-yoga-studios"
-                  className="text-bone/80 hover:text-bone"
-                >
+                <Link to="/pilates-yoga-studios" className="text-bone/80 hover:text-bone">
                   For Pilates and yoga studios
                 </Link>
               </li>
@@ -76,18 +65,15 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/rapid-services"
-                  className="text-bone/80 hover:text-bone"
-                >
-                  Rapid studio
+                <Link to="/rapid-services" className="text-bone/80 hover:text-bone">
+                  Content & documents
                 </Link>
               </li>
             </ul>
           </div>
           <div>
             <p className="font-mono text-xs font-medium tracking-mark text-subtle uppercase">
-              Firm
+              Company
             </p>
             <ul className="mt-4 space-y-2.5 text-sm max-md:space-y-0 max-md:[&_a]:inline-block max-md:[&_a]:py-[13px]">
               <li>
@@ -137,7 +123,7 @@ export function SiteFooter() {
               </li>
             </ul>
           </div>
-          <div>
+          <div className="max-md:col-span-2">
             <p className="font-mono text-xs font-medium tracking-mark text-subtle uppercase">
               Contact
             </p>
@@ -160,12 +146,7 @@ export function SiteFooter() {
                 {ADDRESS.city} {ADDRESS.postcode}
               </li>
               <li>
-                <a
-                  href={LINKEDIN}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hover:text-bone"
-                >
+                <a href={LINKEDIN} target="_blank" rel="noreferrer" className="hover:text-bone">
                   LinkedIn
                 </a>
               </li>
@@ -174,7 +155,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line-on-ink">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-5 text-xs text-subtle sm:flex-row sm:justify-between sm:px-8">
+        <div className="site-width flex flex-col gap-2 py-5 text-xs text-subtle sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} Omnirexis. All rights reserved.</p>
           <p>Manchester, United Kingdom</p>
         </div>
