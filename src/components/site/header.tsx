@@ -58,9 +58,9 @@ export function SiteHeader() {
           to="/"
           aria-label="Omnirexis home"
           onClick={close}
-          className="-ml-1 flex min-h-11 items-center"
+          className="-ml-1 flex min-h-11 min-w-0 items-center"
         >
-          <Wordmark className="h-auto w-[clamp(8rem,40vw,12.5rem)] brightness-125" />
+          <Wordmark className="h-auto w-[clamp(8rem,40vw,12.5rem)] max-w-full brightness-125" />
         </Link>
         <div className="flex items-center gap-1 lg:order-last">
           <Button asChild size="sm" className="h-11 gap-2 px-3 text-xs sm:gap-4 sm:px-5 sm:text-sm">

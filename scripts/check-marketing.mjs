@@ -73,10 +73,11 @@ try {
     assert.equal(submissions[1].intent, "check");
     assert.equal(submissions[1].company, "Example gym");
     assert.match(submissions[1].message, /free enquiry follow-up check/);
-    await page.goto("/facts");
-    await page.setViewportSize({ width: 320, height: 700 });
-    await page.evaluate(() => document.fonts.ready);
-    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320);
+    if (width === 390) {
+      await page.setViewportSize({ width: 320, height: 700 });
+      await page.goto("/facts", { waitUntil: "networkidle" });
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 320);
+    }
     assert.deepEqual(errors, []);
     await page.close();
     console.log(`Marketing journey passed at ${width}px`);
