@@ -91,7 +91,7 @@ function FactsPage() {
             <a href={BOOK_CALL} target="_blank" rel="noreferrer" className={linkCls}>Free 30 minute Zoom strategy call</a>
           </Row>
           <Row label="Social profiles">
-            <ul className="space-y-1">
+            <ul className="space-y-1 wrap-anywhere">
               {SOCIAL_LINKS.map((s) => (
                 <li key={s.id}>
                   {s.name}: <a href={s.href} target="_blank" rel="noreferrer" className={linkCls}>{s.href}</a>
